@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>علماء المسلمين العظام</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* التصميم الأساسي */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary-color: #8a2be2;
+            --secondary-color: #ba55d3;
+            --accent-color: #ff00ff;
+            --accent-color-2: #ff0000;
+            --accent-color-3: #0000ff;
+            --crown-color: #ffd700;
+            --dark-bg: #0a0a0a;
+            --card-bg: #1a1a1a;
+            --text-color: #f0f0f0;
+            --neon-glow: 0 0 10px var(--accent-color), 0 0 20px var(--accent-color), 0 0 30px var(--accent-color);
+        }
+        
+        body {
+            background: var(--dark-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(138, 43, 226, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(186, 85, 211, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 50% 50%, rgba(255, 0, 255, 0.05) 0%, transparent 30%);
+        }
+        
+        /* الأنيميشن الأساسي */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        @keyframes neonPulse {
+            0% {
+                box-shadow: 0 0 5px var(--primary-color), 0 0 10px var(--primary-color);
+            }
+            33% {
+                box-shadow: 0 0 15px var(--accent-color-2), 0 0 30px var(--accent-color-2);
+            }
+            66% {
+                box-shadow: 0 0 15px var(--accent-color-3), 0 0 30px var(--accent-color-3);
+            }
+            100% {
+                box-shadow: 0 0 5px var(--primary-color), 0 0 10px var(--primary-color);
+            }
+        }
+        
+        @keyframes slowNeonPulse {
+            0% {
+                box-shadow: 0 0 5px var(--primary-color), 0 0 10px var(--primary-color);
+            }
+            33% {
+                box-shadow: 0 0 15px var(--accent-color-2), 0 0 30px var(--accent-color-2);
+            }
+            66% {
+                box-shadow: 0 0 15px var(--accent-color-3), 0 0 30px var(--accent-color-3);
+            }
+            100% {
+                box-shadow: 0 0 5px var(--primary-color), 0 0 10px var(--primary-color);
+            }
+        }
+        
+        @keyframes gradientBorder {
+            0% {
+                border-color: var(--primary-color);
+            }
+            25% {
+                border-color: var(--accent-color-2);
+            }
+            50% {
+                border-color: var(--accent-color);
+            }
+            75% {
+                border-color: var(--accent-color-3);
+            }
+            100% {
+                border-color: var(--primary-color);
+            }
+        }
+        
+        @keyframes gradientText {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        @keyframes crownGlow {
+            0%, 100% {
+                text-shadow: 0 0 5px var(--crown-color), 0 0 10px var(--crown-color);
+                transform: scale(1);
+            }
+            50% {
+                text-shadow: 0 0 15px var(--crown-color), 0 0 30px var(--crown-color), 0 0 45px var(--crown-color);
+                transform: scale(1.1);
+            }
+        }
+        
+        /* الهيدر */
+        header {
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.2) 0%, rgba(186, 85, 211, 0.2) 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 0;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 2px solid;
+            animation: gradientBorder 5s infinite;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%238a2be2" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease-out;
+        }
+        
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 0 0 10px var(--primary-color), 0 0 20px var(--primary-color);
+            background: linear-gradient(90deg, #8a2be2, #ff0000, #0000ff, #8a2be2);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientText 5s ease infinite;
+        }
+        
+        header p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        /* فريق الإشراف */
+        .supervisors {
+            background: var(--card-bg);
+            padding: 2rem;
+            margin: 2rem auto;
+            max-width: 1200px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out 0.3s both;
+            border: 1px solid;
+            animation: gradientBorder 5s infinite, neonPulse 4s infinite;
+        }
+        
+        .supervisors h2 {
+            text-align: center;
+            color: var(--text-color);
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .supervisors h2::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color-2), var(--accent-color-3));
+            border-radius: 3px;
+            box-shadow: 0 0 10px var(--accent-color);
+        }
+        
+        .supervisor-cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .supervisor-card {
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.2) 0%, rgba(186, 85, 211, 0.2) 100%);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            flex: 1;
+            min-width: 200px;
+            max-width: 250px;
+            border: 1px solid transparent;
+            animation: gradientBorder 5s infinite;
+        }
+        
+        .supervisor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(138, 43, 226, 0.4);
+            animation: slowNeonPulse 4s infinite !important;
+        }
+        
+        .supervisor-card.main {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: white;
+            box-shadow: 0 0 15px var(--primary-color);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .supervisor-card.main::before {
+            content: "";
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: -10px;
+            bottom: -10px;
+            background: linear-gradient(45deg, var(--crown-color), transparent, var(--crown-color));
+            z-index: -1;
+            border-radius: 15px;
+            opacity: 0.3;
+            animation: gradientBorder 3s infinite;
+        }
+        
+        .crown-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--crown-color);
+            animation: crownGlow 2s infinite;
+            display: block;
+        }
+        
+        .supervisor-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color);
+            text-shadow: 0 0 10px var(--accent-color);
+        }
+        
+        .supervisor-card.main .supervisor-icon {
+            color: white;
+            text-shadow: 0 0 10px white;
+        }
+        
+        .supervisor-card h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+        
+        .supervisor-card p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* مساهمون آخرون */
+        .contributors {
+            background: var(--card-bg);
+            padding: 2rem;
+            margin: 2rem auto;
+            max-width: 1200px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out 0.5s both;
+            border: 1px solid;
+            animation: gradientBorder 5s infinite, neonPulse 4s infinite;
+        }
+        
+        .contributors h2 {
+            text-align: center;
+            color: var(--text-color);
+            margin-bottom: 2rem;
+            font-size: 2rem;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .contributors h2::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--primary-color), var(--accent-color-2), var(--accent-color-3));
+            border-radius: 3px;
+            box-shadow: 0 0 10px var(--accent-color);
+        }
+        
+        .contributor-cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+        
+        .contributor-card {
+            background: linear-gradient(135deg, rgba(255, 0, 0, 0.2) 0%, rgba(0, 0, 255, 0.2) 100%);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            flex: 1;
+            min-width: 200px;
+            max-width: 250px;
+            border: 1px solid transparent;
+            animation: gradientBorder 5s infinite;
+        }
+        
+        .contributor-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 0, 0, 0.4);
+            animation: slowNeonPulse 4s infinite !important;
+        }
+        
+        .contributor-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--accent-color-2);
+            text-shadow: 0 0 10px var(--accent-color-2);
+        }
+        
+        .contributor-card h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.3rem;
+        }
+        
+        .contributor-card p {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        
+        /* المحتوى الرئيسي */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin: 3rem 0 2rem;
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #8a2be2, #ff0000, #0000ff, #8a2be2);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientText 5s ease infinite;
+            padding: 0.5rem 0;
+            border-bottom: 2px solid;
+            border-image: linear-gradient(90deg, #8a2be2, #ff0000, #0000ff) 1;
+        }
+        
+        .scientist {
+            background: var(--card-bg);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            padding: 2.5rem;
+            margin-bottom: 3rem;
+            transition: all 0.4s ease;
+            opacity: 0;
+            transform: translateY(30px);
+            border: 1px solid;
+            animation: gradientBorder 5s infinite;
+        }
+        
+        .scientist.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .scientist:hover {
+            box-shadow: 0 15px 40px rgba(138, 43, 226, 0.4);
+            animation: slowNeonPulse 4s infinite !important;
+        }
+        
+        .scientist h2 {
+            color: var(--text-color);
+            border-bottom: 2px solid rgba(138, 43, 226, 0.3);
+            padding-bottom: 0.8rem;
+            margin-bottom: 1.8rem;
+            font-size: 2.2rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .scientist h2 i {
+            margin-left: 10px;
+            color: var(--accent-color);
+            text-shadow: 0 0 10px var(--accent-color);
+        }
+        
+        .scientist-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2.5rem;
+        }
+        
+        .scientist-text {
+            flex: 1;
+            min-width: 300px;
+            font-size: 1.1rem;
+        }
+        
+        .scientist-text p {
+            margin-bottom: 1.2rem;
+        }
+        
+        .media-section {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+        
+        .images-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            justify-content: center;
+        }
+        
+        .image-container {
+            flex: 1;
+            min-width: 140px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .image-container:hover {
+            transform: scale(1.05);
+        }
+        
+        .image-frame {
+            width: 100%;
+            height: 150px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+            margin: 0 auto;
+            border: 2px solid transparent;
+            animation: gradientBorder 5s infinite;
+            transition: all 0.3s ease;
+        }
+        
+        .image-frame:hover {
+            box-shadow: 0 12px 25px rgba(138, 43, 226, 0.5);
+            animation: slowNeonPulse 4s infinite !important;
+        }
+        
+        .image-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: all 0.5s ease;
+        }
+        
+        .image-frame:hover img {
+            transform: scale(1.1);
+        }
+        
+        .image-caption {
+            margin-top: 0.8rem;
+            font-style: italic;
+            color: #ccc;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+        
+        /* الفوتر */
+        footer {
+            background: linear-gradient(135deg, rgba(138, 43, 226, 0.2) 0%, rgba(186, 85, 211, 0.2) 100%);
+            color: white;
+            text-align: center;
+            padding: 2.5rem 0;
+            margin-top: 3rem;
+            position: relative;
+            overflow: hidden;
+            border-top: 2px solid;
+            animation: gradientBorder 5s infinite;
+        }
+        
+        footer::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%238a2be2" fill-opacity="0.1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .footer-content {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(138, 43, 226, 0.2);
+            border-radius: 50%;
+            color: white;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+            animation: gradientBorder 5s infinite;
+        }
+        
+        .social-icons a:hover {
+            background: var(--accent-color);
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px var(--accent-color);
+            animation: slowNeonPulse 4s infinite !important;
+        }
+        
+        /* تأثيرات متقدمة */
+        .floating-elements {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .floating-element {
+            position: absolute;
+            background: rgba(138, 43, 226, 0.05);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.2);
+        }
+        
+        .floating-element:nth-child(1) {
+            width: 80px;
+            height: 80px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+        
+        .floating-element:nth-child(2) {
+            width: 120px;
+            height: 120px;
+            top: 70%;
+            left: 80%;
+            animation-delay: 2s;
+        }
+        
+        .floating-element:nth-child(3) {
+            width: 60px;
+            height: 60px;
+            top: 40%;
+            left: 85%;
+            animation-delay: 4s;
+        }
+        
+        .neon-light {
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            filter: blur(40px);
+            opacity: 0.3;
+            z-index: -1;
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .neon-light:nth-child(1) {
+            background: var(--primary-color);
+            top: 20%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+        
+        .neon-light:nth-child(2) {
+            background: var(--accent-color-2);
+            top: 60%;
+            left: 80%;
+            animation-delay: 4s;
+        }
+        
+        .neon-light:nth-child(3) {
+            background: var(--accent-color-3);
+            top: 30%;
+            left: 70%;
+            animation-delay: 2s;
+        }
+        
+        /* التجاوب مع الشاشات المختلفة */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2rem;
+            }
+            
+            .scientist-content {
+                flex-direction: column;
+            }
+            
+            .media-section {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .supervisor-cards, .contributor-cards {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .supervisor-card, .contributor-card {
+                max-width: 100%;
+            }
+            
+            .images-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .image-container {
+                width: 100%;
+                max-width: 250px;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- العناصر العائمة -->
+    <div class="floating-elements">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="neon-light"></div>
+        <div class="neon-light"></div>
+        <div class="neon-light"></div>
+    </div>
+    
+    <header>
+        <div class="header-content">
+            <h1>علماء المسلمين العظام</h1>
+            <p>إسهامات رائدة في تقدم الحضارة الإنسانية</p>
+        </div>
+    </header>
+    
+    <!-- فريق الإشراف -->
+    <div class="container">
+        <section class="supervisors">
+            <h2>فريق الإشراف</h2>
+            <div class="supervisor-cards">
+                <div class="supervisor-card main">
+                    <i class="fas fa-crown crown-icon"></i>
+                    <h3>إسلام فلاح</h3>
+                    <p>المشرف الرئيسي</p>
+                </div>
+                <div class="supervisor-card">
+                    <i class="fas fa-user-tie supervisor-icon"></i>
+                    <h3>العربي هيثم</h3>
+                    <p>مشرف</p>
+                </div>
+                <div class="supervisor-card">
+                    <i class="fas fa-user-tie supervisor-icon"></i>
+                    <h3>بدونات شعيب</h3>
+                    <p>مشرف</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- مساهمون آخرون -->
+        <section class="contributors">
+            <h2>مساهمون آخرون</h2>
+            <div class="contributor-cards">
+                <div class="contributor-card">
+                    <i class="fas fa-user-cog contributor-icon"></i>
+                    <h3>ماهر بو رحلا</h3>
+                    <p>مساهم في الإنتاج</p>
+                </div>
+                <div class="contributor-card">
+                    <i class="fas fa-user-cog contributor-icon"></i>
+                    <h3>معرف محمد</h3>
+                    <p>مساهم في الإنتاج</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <div class="container">
+        <h2 class="section-title">علماء المسلمين</h2>
+        
+        <!-- الحسن بن الهيثم -->
+        <section class="scientist" id="alhazen">
+            <h2><i class="fas fa-eye"></i> الحسن بن الهيثم</h2>
+            <div class="scientist-content">
+                <div class="scientist-text">
+                    <p>الحسن بن الهيثم (965-1040م) عالم موسوعي مسلم قدم إسهامات كبيرة في الرياضيات والبصريات والفيزياء وعلم الفلك والهندسة وطب العيون والفلسفة العلمية والإدراك البصري. يعتبر أبو الفيزياء الحديثة وأحد رواد المنهج العلمي التجريبي.</p>
+                    <p>من أهم إنجازاته كتاب "المناظر" الذي أحدث ثورة في علم البصريات، حيث أثبت أن الضوء يأتي من الأجسام إلى العين وليس العكس كما كان سائداً. كما قدم شرحاً علمياً للرؤية ودرس انكسار الضوء وانعكاسه.</p>
+                    <p>اشتهر بمقولته: "لو كنت بمصر لعملت بنيلها عملاً يحصل النفع في كل حالة من حالاته من زيادة ونقصان"، مما دفع الخليفة الفاطمي الحاكم بأمر الله إلى استدعائه إلى مصر.</p>
+                </div>
+                <div class="media-section">
+                    <div class="images-container">
+                        <div class="image-container">
+                            <div class="image-frame">
+                                <img src="https://e.top4top.io/p_3595pf0mg1.jpg" alt="الحسن بن الهيثم">
+                            </div>
+                            <p class="image-caption">الحسن بن الهيثم - أبو البصريات</p>
+                        </div>
+                        <div class="image-container">
+                            <div class="image-frame">
+                                <img src="https://l.top4top.io/p_3595vszrm1.jpg" alt="تجارب ابن الهيثم البصرية">
+                            </div>
+                            <p class="image-caption">تجاربه الرائدة في علم البصريات</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- محمد بن موسى الخوارزمي -->
+        <section class="scientist" id="alkhwarizmi">
+            <h2><i class="fas fa-square-root-alt"></i> محمد بن موسى الخوارزمي</h2>
+            <div class="scientist-content">
+                <div class="scientist-text">
+                    <p>محمد بن موسى الخوارزمي (780-850م) عالم رياضيات وفلك وجغرافيا مسلم، يعتبر أحد أعظم العلماء في تاريخ البشرية. ولد في خوارزم (أوزبكستان حالياً) وعمل في بيت الحكمة في بغداد.</p>
+                    <p>ألف الخوارزمي كتاب "المختصر في حساب الجبر والمقابلة" الذي وضع فيه أسس علم الجبر، وكلمة "Algorithm" مشتقة من اسمه. كما ساهم في تطوير نظام الأرقام العربية الذي أصبح أساس الرياضيات الحديثة.</p>
+                    <p>من أهم إنجازاته وضع جداول فلكية دقيقة، ورسم خريطة للعالم آنذاك، ووضع تقنيات لحل المعادلات الخطية والتربيعية، وقدم مساهمات في علم المثلثات والهندسة.</p>
+                </div>
+                <div class="media-section">
+                    <div class="images-container">
+                        <div class="image-container">
+                            <div class="image-frame">
+                                <img src="https://e.top4top.io/p_3595en67l1.jpg" alt="محمد بن موسى الخوارزمي">
+                            </div>
+                            <p class="image-caption">محمد بن موسى الخوارزمي - أبو الجبر</p>
+                        </div>
+                        <div class="image-container">
+                            <div class="image-frame">
+                                <img src="https://f.top4top.io/p_35952p9yw2.jpg" alt="مخطوطات الخوارزمي">
+                            </div>
+                            <p class="image-caption">مخطوطاته الرياضية التي غيرت العالم</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- البتاني -->
+        <section class="scientist" id="albattani">
+            <h2><i class="fas fa-star-and-crescent"></i> البتاني</h2>
+            <div class="scientist-content">
+                <div class="scientist-text">
+                    <p>أبو عبد الله محمد بن جابر بن سنان البتاني (858-929م) عالم فلك ورياضيات مسلم، يعتبر أحد أعظم الفلكيين في العصور الوسطى. ولد في بتان (تركيا حالياً) وعاش معظم حياته في الرقة (سوريا).</p>
+                    <p>اشتهر البتاني بدقته في الرصد الفلكي، حيث صحح العديد من أرصاد بطليموس وقدم حسابات أكثر دقة لحركة الكواكب وميلان دائرة البروج. كما طور مفاهيم حساب المثلثات وقدم جداول دقيقة للجيب والمماس وظل التمام.</p>
+                    <p>من أهم إنجازاته كتاب "الزيج الصابئ" الذي ترجم إلى اللاتينية وكان له تأثير كبير على تطور علم الفلك في أوروبا. كما حدد طول السنة الشمسية بدقة كبيرة، ودرس كسوف الشمس وخسوف القمر.</p>
+                </div>
+                <div class="media-section">
+                    <div class="images-container">
+                        <div class="image-container">
+                            <div class="image-frame">
+                                <img src="https://a.top4top.io/p_3595vmfi41.jpg" alt="البتاني">
+                            </div>
+                            <p class="image-caption">البتاني - الفلكي العظيم</p>
+                        </div>
+                        <div class="image-container">
+                            <div class="image-frame">
+                                <img src="https://b.top4top.io/p_35958i21o2.jpg" alt="أدوات البتاني الفلكية">
+                            </div>
+                            <p class="image-caption">الأدوات الفلكية التي استخدمها في رصده</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <p>© 2023 موقع علماء المسلمين العظام - جميع الحقوق محفوظة</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p>تحت إشراف: المشرف الرئيسي إسلام فلاح والمشرفين العربي هيثم وبدونات شعيب</p>
+            <p>مساهمون: ماهر بو رحلا ومعرف محمد</p>
+        </div>
+    </footer>
+    
+    <script>
+        // تأثير الظهور عند التمرير
+        document.addEventListener('DOMContentLoaded', function() {
+            const scientistSections = document.querySelectorAll('.scientist');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            scientistSections.forEach(section => {
+                observer.observe(section);
+            });
+            
+            // تأثيرات إضافية للصور
+            const imageFrames = document.querySelectorAll('.image-frame');
+            imageFrames.forEach(frame => {
+                frame.addEventListener('mouseenter', function() {
+                    this.style.boxShadow = '0 0 20px var(--accent-color)';
+                });
+                
+                frame.addEventListener('mouseleave', function() {
+                    this.style.boxShadow = '0 8px 20px rgba(0, 0, 0, 0.3)';
+                });
+            });
+            
+            // تأثير النيون للعناصر
+            const neonElements = document.querySelectorAll('.supervisor-card, .contributor-card, .scientist, .image-frame, .social-icons a');
+            neonElements.forEach(element => {
+                element.addEventListener('mouseenter', function() {
+                    this.style.animation = 'slowNeonPulse 4s infinite, gradientBorder 5s infinite';
+                });
+                
+                element.addEventListener('mouseleave', function() {
+                    this.style.animation = 'gradientBorder 5s infinite';
+                });
+            });
+        });
+    </script>
+</body>
+</html>
